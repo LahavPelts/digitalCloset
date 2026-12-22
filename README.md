@@ -4,6 +4,12 @@ A personal app that holds a photo and details for every piece of clothing, shoes
 
 It is a web app that runs in the phone's browser and can be added to the home screen, so it works on iPhone and Android without an app store. It also works offline after the first visit.
 
+**Live app:** https://lahavpelts.github.io/digitalCloset/
+
+![tests](https://github.com/LahavPelts/digitalCloset/actions/workflows/tests.yml/badge.svg)
+
+<img src="assets/screenshot.png" width="300" alt="Digital Closet on a phone, with sample items" />
+
 ## What it does (Phase 1)
 
 - **Closet grid:** every item as a photo, newest first. Category tabs with counts across the top, a search box, and a Filters panel for color, season, occasion and status, plus sorting by newest, most worn, least worn or name.
